@@ -28,6 +28,8 @@ The output screen shot is given below.
 
 **2) Created source and destination folders under "CS5551_team_11-2_labassignments" repository**
 
+Added ICP partner as collaborator and made this as a shared repository. Contribution and commits by each person are shown in the contribution chart
+
 **3) Created 3 milestones and 6 issues in Zen Hub**
 
 Below images show the burndown chart for each increment
