@@ -60,3 +60,6 @@ Sirisha : initial app design, colors in increment 2, testing on virtual device
 **5) Class diagram for Bank Atm using Creately**
 
 ![](https://github.com/Ruthvicp/CS5551_team_11-2_labassignments/blob/master/LabAssignment1/Documentation/BankAtm.JPG)
+
+**6) References
+https://developer.android.com/training/basics/firstapp/creating-project.html
