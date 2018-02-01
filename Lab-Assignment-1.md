@@ -46,11 +46,12 @@ Below images show the burndown chart for each increment
 ![](https://github.com/Ruthvicp/CS5551_team_11-2_labassignments/blob/master/LabAssignment1/Documentation/Closed_issues.JPG)
 
 **4) Contribution chart for lab assignment 1**
+
 contribution by
 
-ruthvic : app enhancements in increment 1, image in increment 2, over all source code
+Ruthvic : app enhancements in increment 1, image in increment 2, over all source code
 
-sirisha : initial app design, colors in increment 2, testing on virtual device
+Sirisha : initial app design, colors in increment 2, testing on virtual device
 
 ![](https://github.com/Ruthvicp/CS5551_team_11-2_labassignments/blob/master/LabAssignment1/Documentation/ContributionChart.JPG)
 
