@@ -56,6 +56,12 @@ used fire base storage
 
 **5. improved the UI**
 
+On clicking find restaurants, we get list of places based on the
+
+user search preference
+
+![](https://github.com/Ruthvicp/CS5551_team_11-2_labassignments/blob/master/LabAssignment3/Documentation/last_Page.jpg)
+
 
 
 
