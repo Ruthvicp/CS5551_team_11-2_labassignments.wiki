@@ -12,6 +12,12 @@ Name : NAVYA RAMYA SIRISHA
 
 Class Id : 26
 
+### Objective
+
+To create an android app with the below contents
+
+1. Login, Register and Oauth login
+
 Created Login and Registration activities with Oauth sign up using twitter. On Successful login must take the user to the application main activity.
 
 
@@ -30,16 +36,24 @@ created the registration page
 
 
 
+2. Home activity
 
 used machine learning api to find the restaurants that located near by.
 
 ![](https://github.com/Ruthvicp/CS5551_team_11-2_labassignments/blob/master/LabAssignment3/Documentation/home.JPG)
 
 
+3. Fire base real time storage
+
 used fire base storage
 
 
 ![](https://github.com/Ruthvicp/CS5551_team_11-2_labassignments/blob/master/LabAssignment3/Documentation/twiiter_enabled.JPG)
+
+
+4. used location and maps feature
+
+5. improved the UI
 
 
 
