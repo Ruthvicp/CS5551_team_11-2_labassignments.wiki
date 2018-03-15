@@ -49,6 +49,8 @@ Installed karma - jasmine frame work into project to run unit tests
 
 Note : In case karma fails to install, remove any http proxy set to the node.
 
+![](https://github.com/Ruthvicp/CS5551_team_11-2_labassignments/blob/master/LabAssignment4/Documentation/Karma_install.JPG)
+
 **4. Cordova plugin**
 
 Installed cordova camera plugin and geo-location to support the api as well as bar code scanner.
@@ -63,7 +65,7 @@ read bar-code is displayed in the alert
 
 Added yslow extension to chrome and ran the performance test
 
-![](https://github.com/Ruthvicp/CS5551_team_11-2_labassignments/blob/master/LabAssignment4/Documentation/Yslow.JPG
+![](https://github.com/Ruthvicp/CS5551_team_11-2_labassignments/blob/master/LabAssignment4/Documentation/Yslow.JPG)
 
 **6. Deployed to Android device and also to the android emulator**
 
