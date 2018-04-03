@@ -124,6 +124,15 @@ CSS file can found in the project repository.
 
 ***
 
+### **References**
+
+* https://www.npmjs.com/package/google-charts
+
+* https://github.com/mongodb/node-mongodb-native
+
+* https://techbrij.com/mongodb-angularjs-nodejs-sailsjs-crud-bower
+
+
 
 
 
