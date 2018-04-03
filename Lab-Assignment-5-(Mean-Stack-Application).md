@@ -91,6 +91,10 @@ Verifying the data removed from mlab doc as well
 
 ![](https://github.com/Ruthvicp/CS5551_team_11-2_labassignments/blob/master/LabAssignment5/Documentation/No_p.JPG)
 
+Code snippet for delete is shown below
+
+![](https://github.com/Ruthvicp/CS5551_team_11-2_labassignments/blob/master/LabAssignment5/Documentation/code_delete.JPG)
+
 This completes our crud operations on user details with read/insert/update/delete/
 
 
