@@ -61,5 +61,47 @@ The output is as shown below
 
 The other parts of the project, different android activities are shown in the below video as the integration is yet to be completed for the final submission.
 
-The working of android app can be seen below
+The working of android app can be seen at https://www.youtube.com/watch?v=cuIv47Eokms
 
+
+***
+
+
+### Steps to deploy in Heroku
+
+**Dependencies** 
+
+* Add npm, node and git to your project repository
+
+* Create an account at www.heroku.com and login to the portal. Also download the heroku client version at https://devcenter.heroku.com/articles/heroku-cli#download-and-install. Install this in the project repository and verify as shown below
+
+![](https://github.com/Ruthvicp/CS5551_team_11-2_labassignments/blob/master/LabAssignment6/Documentation/heroku_install.JPG)
+
+The data for pie chart has been taken from mongoDB
+
+![](https://github.com/Ruthvicp/CS5551_team_11-2_labassignments/blob/master/LabAssignment6/Documentation/mongo_doc.JPG)
+
+Once the application is created, we can test in local as shown below
+
+![](https://github.com/Ruthvicp/CS5551_team_11-2_labassignments/blob/master/LabAssignment6/Documentation/heroku_running.JPG)
+
+Verify the application by running http://localhost:5000/
+
+After testing we need to push the code to the remote repository to deploy on to heroku cloud platform
+
+* First initialize git and add the files to git staging
+
+* Now commit the code and push to remote repository
+
+* Then create the app in heroku using "heroku create"
+
+The above steps are covered in the below image
+
+![](https://github.com/Ruthvicp/CS5551_team_11-2_labassignments/blob/master/LabAssignment6/Documentation/heroku_create.JPG)
+
+![](https://github.com/Ruthvicp/CS5551_team_11-2_labassignments/blob/master/LabAssignment6/Documentation/git_push.JPG)
+
+
+Now our application is deployed on the heroku cloud platform and can be accessed in the given URL shown when the "heroku create" is run.
+
+My application deployed on heroku can be accessed at https://obscure-sierra-41123.herokuapp.com/
