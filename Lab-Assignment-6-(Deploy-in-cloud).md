@@ -63,6 +63,9 @@ The other parts of the project, different android activities are shown in the be
 
 **The working of android app can be seen at https://www.youtube.com/watch?v=cuIv47Eokms**
 
+**The GIF of the working is shown here**
+![](https://j.gifs.com/rR68ok.gif)
+
 
 ***
 
