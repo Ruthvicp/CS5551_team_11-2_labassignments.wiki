@@ -57,4 +57,9 @@ The output is as shown below
 ![](https://github.com/Ruthvicp/CS5551_team_11-2_labassignments/blob/master/LabAssignment6/Documentation/heroku_output.JPG)
 
 
+***
+
+The other parts of the project, different android activities are shown in the below video as the integration is yet to be completed for the final submission.
+
+The working of android app can be seen below
 
