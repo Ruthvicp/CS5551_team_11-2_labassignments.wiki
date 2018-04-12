@@ -38,6 +38,10 @@ Create an account in https://console.cloud.google.com and login to it.
 
 Create a bucket in storage. Here i have already created a bucket under the name - "ase-lab-3"
 
+Upload the project files to cloud storage bucket and make the link public.
+
+![](https://github.com/Ruthvicp/CS5551_team_11-2_labassignments/blob/master/LabAssignment6/Documentation/GCP_uploadedHtml.JPG)
+
 For the GCP, I have used project related shopping trends to display in the charts
 
 **https://storage.googleapis.com/staging.ase-lab-3-39159.appspot.com/index.html**
