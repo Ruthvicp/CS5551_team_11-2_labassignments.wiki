@@ -50,6 +50,10 @@ The output is as shown below
 
 ![](https://github.com/Ruthvicp/CS5551_team_11-2_labassignments/blob/master/LabAssignment6/Documentation/GCP_Deployed.JPG)
 
+
+***
+
+
 ### Heroku
 
 **The deployed part can be accessed at https://obscure-sierra-41123.herokuapp.com/**
@@ -66,6 +70,10 @@ The output is as shown below
 The other parts of the project, different android activities are shown in the below video as the integration is yet to be completed for the final submission.
 
 ### The working of android app can be seen at https://www.youtube.com/watch?v=cuIv47Eokms
+
+
+***
+
 
 ### The GIF of the working is shown here
 
@@ -113,3 +121,14 @@ The above steps are covered in the below image
 Now our application is deployed on the heroku cloud platform and can be accessed in the given URL shown when the "heroku create" is run.
 
 My application deployed on heroku can be accessed at https://obscure-sierra-41123.herokuapp.com/
+
+
+***
+
+### References
+
+* https://console.cloud.google.com
+
+* https://devcenter.heroku.com/articles/heroku-cli#getting-started
+
+* https://devcenter.heroku.com/articles/heroku-cli#windows
